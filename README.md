@@ -42,7 +42,7 @@ Run `build.bat`. It uses the C# compiler that comes with Windows 10. All the cod
 
 ## Credits
 
-**Claude, Anthropic's AI, did literally all of the coding.** I had the idea, asked for it, and plugged in the controller for testing.
+**Claude, Anthropic's AI, did literally all of the coding.**
 
 The meaning of the battery data comes from Sony's Linux driver, [`hid-playstation.c`](https://github.com/torvalds/linux/blob/master/drivers/hid/hid-playstation.c), and the Bluetooth details from the [PS4 Developer wiki](https://www.psdevwiki.com/ps4/DS4-BT).
 
